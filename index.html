@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Adventures of Chet Wakely</title>
+<meta name="description" content="Short cartoons in the style of 1960s Saturday morning adventure shows, and the comic books of them. Free to watch and read.">
+<meta property="og:title" content="The Adventures of Chet Wakely">
+<meta property="og:description" content="Cartoons and comic books. Still 0¢.">
+<meta property="og:image" content="https://playdeezgames.github.io/chet-wakely/covers/the-circle-of-billable-hours.jpg">
+<style>
+@font-face { font-family: "Chet Bold"; src: url(fonts/chet-bold.ttf); font-display: swap; }
+:root { --ink: #15100f; --paper: #f7efdb; --plum: #3a1038; --gold: #ffd84a; --red: #b32d22; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.55 "Trebuchet MS", "Segoe UI", system-ui, sans-serif; }
+h1, h2, .kicker, .button { font-family: "Chet Bold", Impact, sans-serif; font-weight: 400; text-transform: uppercase; }
+header { background: var(--plum) repeating-conic-gradient(from 0deg at 50% 120%, #ffffff12 0 6deg, #0000 6deg 12deg); color: var(--paper); text-align: center; padding: 3.5rem 1rem 3rem; border-bottom: 5px solid var(--ink); }
+h1 { color: var(--gold); font-size: clamp(2.6rem, 11vw, 6.5rem); line-height: 1.05; margin: 0; text-shadow: .05em .06em 0 var(--ink); }
+h1 small { display: block; font-size: .34em; color: var(--paper); text-shadow: none; margin-bottom: .3em; }
+header p { max-width: 36rem; margin: 1.2rem auto 0; }
+main { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+section { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: 2.5rem; align-items: start; padding: 3.5rem 0; }
+section + section { border-top: 3px solid var(--ink); }
+.cover img { display: block; width: 100%; height: auto; box-shadow: 8px 10px 0 #15100f40; transition: transform .15s; }
+.cover:hover img { transform: translate(-3px, -4px); }
+.kicker { margin: 0; color: var(--red); font-size: 1.05rem; }
+h2 { font-size: clamp(1.7rem, 4.5vw, 2.6rem); line-height: 1.12; margin: .2rem 0 .8rem; }
+.words p { max-width: 38rem; } .words .kicker + h2 + p { margin-top: 0; }
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: 1.2rem 0 1.5rem; }
+.links span { font-size: .95rem; }
+a { color: #7a1f5c; } a:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.button { display: inline-block; background: var(--gold); color: var(--ink); text-decoration: none; border: 3px solid var(--ink); padding: .6rem 1.1rem .5rem; line-height: 1.1; font-size: 1.1rem; }
+.button:hover { background: #ffe98a; }
+.film { aspect-ratio: 4 / 3; background: var(--ink); border: 3px solid var(--ink); } .film iframe { display: block; width: 100%; height: 100%; border: 0; }
+.ad { grid-template-columns: minmax(0, 1fr) minmax(0, 28rem); align-items: center; }
+footer { background: var(--ink); color: var(--paper); padding: 2.5rem 1.25rem; } footer div { max-width: 68rem; margin: 0 auto; } footer p { max-width: 46rem; margin: 0 0 1rem; font-size: 1rem; } footer a { color: var(--gold); }
+@media (max-width: 46rem) { section, .ad { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding: 2.5rem 0; } .cover { max-width: 17rem; } }
+@media (prefers-reduced-motion: reduce) { .cover img { transition: none; } }
+</style>
+</head>
+<body>
+<header>
+<h1><small>The Adventures of</small>Chet Wakely</h1>
+<p>A man in pyjamas, a barbarian who speaks only Finnish, and a closet that goes somewhere else. Every cartoon, and the comic book of each one. Still 0¢.</p>
+</header>
+<main>
+<section id="the-world-beyond"><a class="cover" href="comics/the-world-beyond.pdf"><img src="covers/the-world-beyond.jpg" width="600" height="929" alt="Comic book cover: The Adventures of Chet Wakely number 1, The World Beyond"></a><div class="words"><p class="kicker">Episode one</p><h2>The World Beyond</h2><p>Midnight, in the quiet town of Pleasant Falls. Here sleeps Chet Wakely. An ordinary man, with an ordinary job, and an ordinary closet. Or so he believes!</p><p class="links"><a class="button" href="comics/the-world-beyond.pdf">Read the comic</a> <span>PDF, 8 pages, 7 MB</span> <a href="https://youtu.be/ce0bIdI7R3M">Watch on YouTube</a></p><div class="film"><iframe src="https://www.youtube-nocookie.com/embed/ce0bIdI7R3M" title="Cartoon: The World Beyond" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div></div></section>
+<section id="the-sword-and-the-slippers"><a class="cover" href="comics/the-sword-and-the-slippers.pdf"><img src="covers/the-sword-and-the-slippers.jpg" width="600" height="929" alt="Comic book cover: The Adventures of Chet Wakely number 2, The Sword and the Slippers" loading="lazy"></a><div class="words"><p class="kicker">Episode two</p><h2>The Sword and the Slippers</h2><p>Chet is on the wrong world, in the wrong shoes, and about to be the right size for lunch. Enter a barbarian with a sword, a shield, and five years of university. She speaks only Finnish. He does not.</p><p class="links"><a class="button" href="comics/the-sword-and-the-slippers.pdf">Read the comic</a> <span>PDF, 14 pages, 14 MB</span> <a href="https://youtu.be/3tytY893mIE">Watch on YouTube</a></p><div class="film"><iframe src="https://www.youtube-nocookie.com/embed/3tytY893mIE" title="Cartoon: The Sword and the Slippers" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div></div></section>
+<section class="ad"><div class="words"><p class="kicker">A word from our sponsor</p><h2>Chet-Os</h2><p>The only cereal made from real Os. Steve tested. Grumpy approved. Prize inside! (This is a joke. There is no cereal, no P.O. box and no helmet.)</p><p class="links"><a href="https://youtu.be/O4AjLt-2Nb0">Watch on YouTube</a></p></div><div class="film"><iframe src="https://www.youtube-nocookie.com/embed/O4AjLt-2Nb0" title="Cartoon: Chet-Os" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div></section>
+<section id="the-cave-of-too-many-legs"><a class="cover" href="comics/the-cave-of-too-many-legs.pdf"><img src="covers/the-cave-of-too-many-legs.jpg" width="600" height="929" alt="Comic book cover: The Adventures of Chet Wakely number 3, The Cave of Too Many Legs" loading="lazy"></a><div class="words"><p class="kicker">Episode three</p><h2>The Cave of Too Many Legs</h2><p>A storm! A cave! A perfectly good reason not to go into the cave! Chet takes shelter, and finds that somebody has hung curtains. Those are not curtains.</p><p class="links"><a class="button" href="comics/the-cave-of-too-many-legs.pdf">Read the comic</a> <span>PDF, 19 pages, 19 MB</span> <a href="https://youtu.be/1cZqh4P0N2Q">Watch on YouTube</a></p><div class="film"><iframe src="https://www.youtube-nocookie.com/embed/1cZqh4P0N2Q" title="Cartoon: The Cave of Too Many Legs" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div></div></section>
+<section id="the-town-with-no-cults"><a class="cover" href="comics/the-town-with-no-cults.pdf"><img src="covers/the-town-with-no-cults.jpg" width="600" height="929" alt="Comic book cover: The Adventures of Chet Wakely number 4, The Town With No Cults" loading="lazy"></a><div class="words"><p class="kicker">Episode four</p><h2>The Town With No Cults</h2><p>What's a Henway? About fifteen pounds. What's a Piecost? About ten dollars. Chet keeps asking, a barbarian keeps notes, and a pig would like it known that it is a chicken.</p><p class="links"><a class="button" href="comics/the-town-with-no-cults.pdf">Read the comic</a> <span>PDF, 23 pages, 20 MB</span> <a href="https://youtu.be/LL8vh5mnQfA">Watch on YouTube</a></p><div class="film"><iframe src="https://www.youtube-nocookie.com/embed/LL8vh5mnQfA" title="Cartoon: The Town With No Cults" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div></div></section>
+<section id="the-circle-of-billable-hours"><a class="cover" href="comics/the-circle-of-billable-hours.pdf"><img src="covers/the-circle-of-billable-hours.jpg" width="600" height="929" alt="Comic book cover: The Adventures of Chet Wakely number 5, The Circle of Billable Hours" loading="lazy"></a><div class="words"><p class="kicker">Episode five</p><h2>The Circle of Billable Hours</h2><p>A barbarian needs the toenails of a snake. The nearest snake is a lawyer, he was in bed, and he would like it noted that the clock is running.</p><p class="links"><a class="button" href="comics/the-circle-of-billable-hours.pdf">Read the comic</a> <span>PDF, 22 pages, 20 MB</span> <a href="https://youtu.be/rdI0DUxfvVs">Watch on YouTube</a></p><div class="film"><iframe src="https://www.youtube-nocookie.com/embed/rdI0DUxfvVs" title="Cartoon: The Circle of Billable Hours" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div></div></section>
+</main>
+<footer><div>
+<p>Scripts, drawings, animation, music, comic books and this page were written in code by Claude, an AI agent, from the author's stories and at the author's direction. No image, video or music generator was used. The voices are synthetic (Kokoro TTS). No Finnish speaker has checked the Finnish.</p>
+<p>Grumpy is based on the "Enrage" icon by Delapouite, <a href="https://game-icons.net/1x1/delapouite/enrage.html">game-icons.net</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, recoloured and changed. The characters are original, and this is not connected with any studio or existing show.</p>
+<p><a href="https://www.youtube.com/playlist?list=PLKQWsGhG9h7U">The whole playlist on YouTube</a> · <a href="https://playdeezgames.github.io/oeuvre-of-splorr/">Games by the same author</a></p>
+</div></footer>
+</body>
+</html>
